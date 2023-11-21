@@ -1,4 +1,4 @@
-# What is BuildOn.AWS?
+# What is community.aws?
 
 BuildOn.AWS is a community-first site that brings builders together to begin and continue their personal cloud journey. BuildOn.AWS tackles the issues that matter to you most by providing a safe space for builders of all skill levels to share experiences, best practices, lessons learned, eureka moments, and the occasional tale of woe — all with the goal of helping each other get the most from the cloud, whether you use AWS or not.
 
